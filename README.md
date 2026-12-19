@@ -199,5 +199,5 @@ Implementation: Create a new "Navigator Agent" using tools like Selenium or Pupp
 
 # Author
 
-**Kush Kumar**  
-Email: kushk.ug23.ec@nitp.ac.in
+**Roshani Rai**  
+Email: roshaniray2626@gmail.com
